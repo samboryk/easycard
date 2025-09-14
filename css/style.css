@@ -27,12 +27,19 @@ a{
 
 .header{
   height: 120px;
-  position: fixed;
+  position: relative;;
   top: 0;
   width: 100%;
   z-index: 100;
 }
 
+.header.fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgba(0,0,0,0.8);
+  backdrop-filter: blur(15px);
+}
 
 .header::before {
   content: "";
@@ -1625,4 +1632,4 @@ filter: drop-shadow(#E38D28 0  0 30px);
 }
 .burger-container {
   top: 20px;
-}
+}}

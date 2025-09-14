@@ -17,78 +17,92 @@
   <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Afacad:ital,wght@0,400..700;1,400..700&family=Days+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jaro:opsz@6..72&family=Matemasie&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Spicy+Rice&display=swap" rel="stylesheet">
   </head>
 <body>
-  <header class="header">
-    <div class="container">  
-  <div class="navbar">
-    <a href=""><img class="logo"  src="images/Logo.svg" alt=""></a>
-    <div class="menu">
-      <a href="">Головна</a>
-      <div class="dropdown">
-        <a href="">Функції <img src="images/drop.svg" alt=""></a>
-        <div class="dropdown-content">
-          <a href="#">Автоплатежі</a>
-          <a href="#">Захист</a>
-          <a href="#">Поповнення</a>
+<header class="header" id="header">
+  <div class="container">  
+    <div class="header_top" id="header_top">
+      <div class="navbar">
+        <a href=""><img class="logo" src="images/Logo.svg" alt=""></a>
+        <div class="menu">
+          <a href="">Головна</a>
+          <div class="dropdown">
+            <a href="">Функції <img src="images/drop.svg" alt=""></a>
+            <div class="dropdown-content">
+              <a href="#">Автоплатежі</a>
+              <a href="#">Захист</a>
+              <a href="#">Поповнення</a>
+            </div>
+          </div>
+          <div class="dropdown">
+            <a href="">Послуги <img src="images/drop.svg" alt=""></a>
+            <div class="dropdown-content">
+              <a href="#">Інтеграція</a>
+              <a href="#">Підтримка</a>
+              <a href="#">Аналітика</a>
+            </div>
+          </div>
+          <div class="dropdown">
+            <a href="">Пропозиції <img src="images/drop.svg" alt=""></a>
+            <div class="dropdown-content">
+              <a href="#">Бонуси</a>
+              <a href="#">Кешбек</a>
+              <a href="#">Тарифи</a>
+            </div>
+          </div>
         </div>
-      </div>
-      <div class="dropdown">
-        <a href="">Послуги <img src="images/drop.svg" alt=""></a>
-        <div class="dropdown-content">
-          <a href="#">Інтеграція</a>
-          <a href="#">Підтримка</a>
-          <a href="#">Аналітика</a>
-        </div>
-      </div>
-      <div class="dropdown">
-        <a href="">Пропозиції <img src="images/drop.svg" alt=""></a>
-        <div class="dropdown-content">
-          <a href="#">Бонуси</a>
-          <a href="#">Кешбек</a>
-          <a href="#">Тарифи</a>
-        </div>
-      </div>
-    </div>
-  <a href=""><button class="button-1">Зв'язатися з нами</button></a>
-  <!-- Hidden Checkbox to Control Menu -->
-  <input type="checkbox" id="burger-toggle">
-  <!-- Burger Icon -->
-  <label for="burger-toggle" class="burger-container">
-    <div class="burger-line"></div>
-    <div class="burger-line"></div>
-    <div class="burger-line"></div>
-  </label>
-  <!-- Navigation Menu -->
-  <nav class="nav-menu">
-    <ul>
-      <li><a href="#home">Головна</a></li>
-      <li><div class="dropdown">
-        <p href="">Функції <img src="images/drop.svg" alt=""></p>
-        <div class="dropdown-content">
-          <a href="#">Автоплатежі</a>
-          <a href="#">Захист</a>
-          <a href="#">Поповнення</a>
-        </div>
-      </div></li>
-      <li>      <div class="dropdown">
-        <p href="">Послуги <img src="images/drop.svg" alt=""></p>
-        <div class="dropdown-content">
-          <a href="#">Інтеграція</a>
-          <a href="#">Підтримка</a>
-          <a href="#">Аналітика</a>
-        </div>
-      </div></li>
-      <li><div class="dropdown">
-        <p href="">Пропозиції <img src="images/drop.svg" alt=""></p>
-        <div class="dropdown-content">
-          <a href="#">Бонуси</a>
-          <a href="#">Кешбек</a>
-          <a href="#">Тарифи</a>
-        </div>
-      </div></li>
-    </ul> 
-  </nav>
+        <a href=""><button class="button-1">Зв'язатися з нами</button></a>
+      </div> <!-- navbar -->
 
+      <!-- Hidden Checkbox to Control Menu -->
+      <input type="checkbox" id="burger-toggle">
+      <!-- Burger Icon -->
+      <label for="burger-toggle" class="burger-container">
+        <div class="burger-line"></div>
+        <div class="burger-line"></div>
+        <div class="burger-line"></div>
+      </label>
+
+      <!-- Navigation Menu -->
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="#home">Головна</a></li>
+          <li>
+            <div class="dropdown">
+              <a href="#">Функції <img src="images/drop.svg" alt=""></a>
+              <div class="dropdown-content">
+                <a href="#">Автоплатежі</a>
+                <a href="#">Захист</a>
+                <a href="#">Поповнення</a>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="dropdown">
+              <a href="#">Послуги <img src="images/drop.svg" alt=""></a>
+              <div class="dropdown-content">
+                <a href="#">Інтеграція</a>
+                <a href="#">Підтримка</a>
+                <a href="#">Аналітика</a>
+              </div>
+            </div>
+          </li>
+          <li>
+            <div class="dropdown">
+              <a href="#">Пропозиції <img src="images/drop.svg" alt=""></a>
+              <div class="dropdown-content">
+                <a href="#">Бонуси</a>
+                <a href="#">Кешбек</a>
+                <a href="#">Тарифи</a>
+              </div>
+            </div>
+          </li>
+        </ul> 
+      </nav>
+
+    </div> <!-- header_top -->
+  </div> <!-- container -->
 </header>
+
+
 <div class="bg">
 <video  class="video bg" src="images/ип.mp4" autoplay="autoplay" muted="muted" loop="loop" ></video>
 <section class="section-one">
@@ -330,6 +344,8 @@
 </button>
 
 <script src="js/main.js"></script>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 
 </body>
 </html>
