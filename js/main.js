@@ -1,8 +1,8 @@
 // Очікуємо повного завантаження DOM
 $(document).ready(function () {
   // Перевіряємо, чи є елемент із класом autoplay
-  if ($('.slider').length > 0) {
-    $('.slider').slick({
+  if ($('.autoplay').length > 0) {
+    $('.autoplay').slick({
       slidesToShow: 5,
       slidesToScroll: 1,
       autoplay: true,
@@ -81,14 +81,3 @@ window.addEventListener("resize", () => {
       }
     ]
   });
-
-
-window.addEventListener("scroll", function() {
-  const header = document.querySelector(".header");
-  
-  if (window.scrollY > 100) {
-    header.classList.add("fixed");
-  } else {
-    header.classList.remove("fixed");
-  }
-});
